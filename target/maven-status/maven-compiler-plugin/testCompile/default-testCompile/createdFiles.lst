@@ -1,0 +1,7 @@
+com\mediplus\tests\GetEndpointsTest.class
+com\mediplus\tests\PutEndpointTest.class
+com\mediplus\tests\BaseTest.class
+com\mediplus\tests\AuthSecurityTest.class
+com\mediplus\tests\DeleteEndpointTest.class
+com\mediplus\tests\NegativeTests.class
+com\mediplus\tests\PostEndpointsTest.class

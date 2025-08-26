@@ -1,0 +1,1 @@
+Ejecución local pendiente. Suba resultados de target/surefire-reports aquí.
